@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+env/
+
+# Large files exceeding GitHub's 100MB limit
+framingham_high_fidelity_10M.csv
+heart_disease_outputs_20260420_154621 (1)/heart_disease_random_forest_pipeline.pkl
